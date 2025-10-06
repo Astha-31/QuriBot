@@ -12,7 +12,7 @@ const App = () => {
   const [screen, setScreen] = useState(1);
   const [prompt, setPrompt] = useState("");
   const [loading, setLoading] = useState(false);
-  const ai = new GoogleGenAI({ apiKey: "YOUR_API_KEY" });
+  const ai = new GoogleGenAI({ apiKey: "AIzaSyB-Z35uOsH6wIB1VSG_q6S5U46QStLozWE" });
   let messages = [];
 
   const [data, setData] = useState(messages);
@@ -48,7 +48,7 @@ const App = () => {
         {
           screen === 1 ?
             <div className="screen-1 w-screen h-[65vh] px-[150px] flex items-center justify-center flex-col">
-              <h3 className='!text-[40px] font-[700]'>Bot<span className='text-purple-500'>GPT</span></h3>
+              <h3 className='!text-[40px] font-[700]'>Quri<span className='text-purple-500'>Bot</span></h3>
               <div className="flex mt-5 items-center gap-[15px]">
                 <div className="card w-[200px] h-[fit] cursor-pointer bg-zinc-800 transition-all hover:bg-gray-800 rounded-lg p-[15px]">
                  <i className='text-[30px]'><RiComputerFill/></i>
@@ -80,7 +80,7 @@ const App = () => {
                               <p>{item.content}</p>
                             </div> :
                             <div className="ai bg-gray-800 w-fit max-w-[40vw] mb-5 mr-[auto] p-[15px]">
-                              <p className='text-[14px] text-[gray]'>BotGPT</p>
+                              <p className='text-[14px] text-[gray]'>QuriBot</p>
                               <Markdown>
                                 {item.content}
                               </Markdown>
@@ -108,7 +108,7 @@ const App = () => {
             }
           }} onChange={(e) => { setPrompt(e.target.value) }} value={prompt} type="text" placeholder='Enter your prompt!' className='flex-1 bg-transparent rounded-lg p-[15px] outline-none text-[18px] font-[500]' />
         </div>
-        <p className='text-[gray] text-center mt-3'>BotGPT can make mistakes! cross check it.</p>
+        <p className='text-[gray] text-center mt-3'>QuriBot can make mistakes! cross check it.</p>
       </div>
     </div>
   )
